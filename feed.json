@@ -1,0 +1,629 @@
+{
+ "title": "Venture",
+ "subtitle": "Chalet and mountain edits 4 Dec",
+ "ratio": "0.5625",
+ "groups": {
+  "C": "Chalet",
+  "M": "Mountain",
+  "X": "Chalet to Mountain"
+ },
+ "order": [
+  "C",
+  "M",
+  "X"
+ ],
+ "items": [
+  {
+   "title": "Wild",
+   "tag": "Chalet",
+   "tagAlt": false,
+   "meta": [
+    "S1",
+    "Round 1"
+   ],
+   "short": "S1",
+   "id": "s1_c",
+   "group": "C",
+   "kind": "video",
+   "dur": 12.61,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "New Checks",
+   "tag": "Chalet",
+   "tagAlt": false,
+   "meta": [
+    "S2",
+    "Round 1"
+   ],
+   "short": "S2",
+   "id": "s2_c",
+   "group": "C",
+   "kind": "video",
+   "dur": 18.37,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Strings",
+   "tag": "Chalet",
+   "tagAlt": false,
+   "meta": [
+    "S3",
+    "Round 1"
+   ],
+   "short": "S3",
+   "id": "s3_c",
+   "group": "C",
+   "kind": "video",
+   "dur": 10.47,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Something Good",
+   "tag": "Chalet",
+   "tagAlt": false,
+   "meta": [
+    "S4",
+    "Round 2"
+   ],
+   "short": "S4",
+   "id": "s4_c",
+   "group": "C",
+   "kind": "video",
+   "dur": 8.71,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Quick Matching Looks",
+   "tag": "Chalet",
+   "tagAlt": false,
+   "meta": [
+    "N01",
+    "New audio"
+   ],
+   "short": "N1",
+   "id": "n01_c",
+   "group": "C",
+   "kind": "video",
+   "dur": 11.11,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Male Outfit and Detail",
+   "tag": "Chalet",
+   "tagAlt": false,
+   "meta": [
+    "N02",
+    "New audio"
+   ],
+   "short": "N2",
+   "id": "n02_c",
+   "group": "C",
+   "kind": "video",
+   "dur": 10.2,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Female Lookbook",
+   "tag": "Chalet",
+   "tagAlt": false,
+   "meta": [
+    "N03",
+    "New audio"
+   ],
+   "short": "N3",
+   "id": "n03_c",
+   "group": "C",
+   "kind": "video",
+   "dur": 10.05,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Movement and Accessories",
+   "tag": "Chalet",
+   "tagAlt": false,
+   "meta": [
+    "N04",
+    "New audio"
+   ],
+   "short": "N4",
+   "id": "n04_c",
+   "group": "C",
+   "kind": "video",
+   "dur": 11.82,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Flowers and Matching Shirts",
+   "tag": "Chalet",
+   "tagAlt": false,
+   "meta": [
+    "N05",
+    "New audio"
+   ],
+   "short": "N5",
+   "id": "n05_c",
+   "group": "C",
+   "kind": "video",
+   "dur": 15.07,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Longer Lifestyle Montage",
+   "tag": "Chalet",
+   "tagAlt": false,
+   "meta": [
+    "N06",
+    "New audio"
+   ],
+   "short": "N6",
+   "id": "n06_c",
+   "group": "C",
+   "kind": "video",
+   "dur": 22.73,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Male Detail and Movement",
+   "tag": "Chalet",
+   "tagAlt": false,
+   "meta": [
+    "N07",
+    "New audio"
+   ],
+   "short": "N7",
+   "id": "n07_c",
+   "group": "C",
+   "kind": "video",
+   "dur": 11.63,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Phone Build into Matching Looks",
+   "tag": "Chalet",
+   "tagAlt": false,
+   "meta": [
+    "N08",
+    "New audio"
+   ],
+   "short": "N8",
+   "id": "n08_c",
+   "group": "C",
+   "kind": "video",
+   "dur": 16.74,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Wild",
+   "tag": "Mountain",
+   "tagAlt": true,
+   "meta": [
+    "S1",
+    "Round 2"
+   ],
+   "short": "S1",
+   "id": "s1_m",
+   "group": "M",
+   "kind": "video",
+   "dur": 12.61,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "New Checks",
+   "tag": "Mountain",
+   "tagAlt": true,
+   "meta": [
+    "S2",
+    "Round 2"
+   ],
+   "short": "S2",
+   "id": "s2_m",
+   "group": "M",
+   "kind": "video",
+   "dur": 18.37,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Strings",
+   "tag": "Mountain",
+   "tagAlt": true,
+   "meta": [
+    "S3",
+    "Round 2"
+   ],
+   "short": "S3",
+   "id": "s3_m",
+   "group": "M",
+   "kind": "video",
+   "dur": 10.47,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Something Good",
+   "tag": "Mountain",
+   "tagAlt": true,
+   "meta": [
+    "S4",
+    "Round 2"
+   ],
+   "short": "S4",
+   "id": "s4_m",
+   "group": "M",
+   "kind": "video",
+   "dur": 8.71,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Quick Matching Looks",
+   "tag": "Mountain",
+   "tagAlt": true,
+   "meta": [
+    "N01",
+    "New audio"
+   ],
+   "short": "N1",
+   "id": "n01_m",
+   "group": "M",
+   "kind": "video",
+   "dur": 11.11,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Male Outfit and Detail",
+   "tag": "Mountain",
+   "tagAlt": true,
+   "meta": [
+    "N02",
+    "New audio"
+   ],
+   "short": "N2",
+   "id": "n02_m",
+   "group": "M",
+   "kind": "video",
+   "dur": 10.2,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Female Lookbook",
+   "tag": "Mountain",
+   "tagAlt": true,
+   "meta": [
+    "N03",
+    "New audio"
+   ],
+   "short": "N3",
+   "id": "n03_m",
+   "group": "M",
+   "kind": "video",
+   "dur": 10.05,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Movement and Accessories",
+   "tag": "Mountain",
+   "tagAlt": true,
+   "meta": [
+    "N04",
+    "New audio"
+   ],
+   "short": "N4",
+   "id": "n04_m",
+   "group": "M",
+   "kind": "video",
+   "dur": 11.82,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Flowers and Matching Shirts",
+   "tag": "Mountain",
+   "tagAlt": true,
+   "meta": [
+    "N05",
+    "New audio"
+   ],
+   "short": "N5",
+   "id": "n05_m",
+   "group": "M",
+   "kind": "video",
+   "dur": 15.07,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Longer Lifestyle Montage",
+   "tag": "Mountain",
+   "tagAlt": true,
+   "meta": [
+    "N06",
+    "New audio"
+   ],
+   "short": "N6",
+   "id": "n06_m",
+   "group": "M",
+   "kind": "video",
+   "dur": 22.73,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Male Detail and Movement",
+   "tag": "Mountain",
+   "tagAlt": true,
+   "meta": [
+    "N07",
+    "New audio"
+   ],
+   "short": "N7",
+   "id": "n07_m",
+   "group": "M",
+   "kind": "video",
+   "dur": 11.63,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Phone Build into Matching Looks",
+   "tag": "Mountain",
+   "tagAlt": true,
+   "meta": [
+    "N08",
+    "New audio"
+   ],
+   "short": "N8",
+   "id": "n08_m",
+   "group": "M",
+   "kind": "video",
+   "dur": 16.74,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Wild",
+   "tag": "Chalet to Mountain",
+   "tagAlt": false,
+   "meta": [
+    "S1",
+    "Round 2"
+   ],
+   "short": "S1",
+   "id": "s1_x",
+   "group": "X",
+   "kind": "video",
+   "dur": 12.61,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "New Checks",
+   "tag": "Chalet to Mountain",
+   "tagAlt": false,
+   "meta": [
+    "S2",
+    "Round 2"
+   ],
+   "short": "S2",
+   "id": "s2_x",
+   "group": "X",
+   "kind": "video",
+   "dur": 18.37,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Strings",
+   "tag": "Chalet to Mountain",
+   "tagAlt": false,
+   "meta": [
+    "S3",
+    "Round 2"
+   ],
+   "short": "S3",
+   "id": "s3_x",
+   "group": "X",
+   "kind": "video",
+   "dur": 10.47,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Something Good",
+   "tag": "Chalet to Mountain",
+   "tagAlt": false,
+   "meta": [
+    "S4",
+    "Round 2"
+   ],
+   "short": "S4",
+   "id": "s4_x",
+   "group": "X",
+   "kind": "video",
+   "dur": 8.71,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Quick Matching Looks",
+   "tag": "Chalet to Mountain",
+   "tagAlt": false,
+   "meta": [
+    "N01",
+    "New audio"
+   ],
+   "short": "N1",
+   "id": "n01_x",
+   "group": "X",
+   "kind": "video",
+   "dur": 11.11,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Male Outfit and Detail",
+   "tag": "Chalet to Mountain",
+   "tagAlt": false,
+   "meta": [
+    "N02",
+    "New audio"
+   ],
+   "short": "N2",
+   "id": "n02_x",
+   "group": "X",
+   "kind": "video",
+   "dur": 10.2,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Female Lookbook",
+   "tag": "Chalet to Mountain",
+   "tagAlt": false,
+   "meta": [
+    "N03",
+    "New audio"
+   ],
+   "short": "N3",
+   "id": "n03_x",
+   "group": "X",
+   "kind": "video",
+   "dur": 10.05,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Movement and Accessories",
+   "tag": "Chalet to Mountain",
+   "tagAlt": false,
+   "meta": [
+    "N04",
+    "New audio"
+   ],
+   "short": "N4",
+   "id": "n04_x",
+   "group": "X",
+   "kind": "video",
+   "dur": 11.82,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Flowers and Matching Shirts",
+   "tag": "Chalet to Mountain",
+   "tagAlt": false,
+   "meta": [
+    "N05",
+    "New audio"
+   ],
+   "short": "N5",
+   "id": "n05_x",
+   "group": "X",
+   "kind": "video",
+   "dur": 15.07,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Longer Lifestyle Montage",
+   "tag": "Chalet to Mountain",
+   "tagAlt": false,
+   "meta": [
+    "N06",
+    "New audio"
+   ],
+   "short": "N6",
+   "id": "n06_x",
+   "group": "X",
+   "kind": "video",
+   "dur": 22.73,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Male Detail and Movement",
+   "tag": "Chalet to Mountain",
+   "tagAlt": false,
+   "meta": [
+    "N07",
+    "New audio"
+   ],
+   "short": "N7",
+   "id": "n07_x",
+   "group": "X",
+   "kind": "video",
+   "dur": 11.63,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Phone Build into Matching Looks",
+   "tag": "Chalet to Mountain",
+   "tagAlt": false,
+   "meta": [
+    "N08",
+    "New audio"
+   ],
+   "short": "N8",
+   "id": "n08_x",
+   "group": "X",
+   "kind": "video",
+   "dur": 16.74,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  }
+ ]
+}
